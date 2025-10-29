@@ -1,0 +1,8 @@
+C:\Users\5m\Desktop\punktykarne\punktykarne\bin\Debug\punktykarne.exe.config
+C:\Users\5m\Desktop\punktykarne\punktykarne\bin\Debug\punktykarne.exe
+C:\Users\5m\Desktop\punktykarne\punktykarne\bin\Debug\punktykarne.pdb
+C:\Users\5m\Desktop\punktykarne\punktykarne\obj\Debug\punktykarne.csproj.AssemblyReference.cache
+C:\Users\5m\Desktop\punktykarne\punktykarne\obj\Debug\punktykarne.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\punktykarne\punktykarne\obj\Debug\punktykarne.exe
+C:\Users\5m\Desktop\punktykarne\punktykarne\obj\Debug\punktykarne.pdb
+C:\Users\5m\Desktop\punktykarne\punktykarne\obj\Debug\punktykarne.exe.config
